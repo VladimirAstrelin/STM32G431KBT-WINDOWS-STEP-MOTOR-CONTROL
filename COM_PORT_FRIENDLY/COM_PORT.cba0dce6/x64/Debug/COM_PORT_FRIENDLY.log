@@ -1,0 +1,4 @@
+﻿  dialog_proc.c
+D:\EL\WINDOWS\APPS\COM_PORT_FRIENDLY\COM_PORT_FRIENDLY\dialog_proc.c(351,35): warning C4267: 'function': conversion from 'size_t' to 'DWORD', possible loss of data
+D:\EL\WINDOWS\APPS\COM_PORT_FRIENDLY\COM_PORT_FRIENDLY\dialog_proc.c(440,31): warning C4267: 'function': conversion from 'size_t' to 'DWORD', possible loss of data
+  COM_PORT_FRIENDLY.vcxproj -> D:\EL\WINDOWS\APPS\COM_PORT_FRIENDLY\COM_PORT_FRIENDLY\x64\Debug\COM_PORT_FRIENDLY.exe

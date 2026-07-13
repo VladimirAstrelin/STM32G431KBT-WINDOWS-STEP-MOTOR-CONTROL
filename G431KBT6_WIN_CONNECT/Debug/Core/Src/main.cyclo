@@ -1,0 +1,9 @@
+../Core/Src/main.c:140:6:UART1_SendByte	1
+../Core/Src/main.c:148:6:TMC2209_SetCurrent	3
+../Core/Src/main.c:189:6:TMC2209_Init	1
+../Core/Src/main.c:200:6:motor_enable	2
+../Core/Src/main.c:213:6:step_pulse	2
+../Core/Src/main.c:225:6:motor_step	6
+../Core/Src/main.c:264:5:main	23
+../Core/Src/main.c:444:6:SystemClock_Config	3
+../Core/Src/main.c:493:6:Error_Handler	1

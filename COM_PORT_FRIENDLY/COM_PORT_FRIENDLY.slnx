@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="COM_PORT_FRIENDLY.vcxproj" Id="cba0dce6-f637-4bc9-ba67-3d30982f48f1" />
+</Solution>

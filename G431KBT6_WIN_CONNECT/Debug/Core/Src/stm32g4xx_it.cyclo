@@ -1,0 +1,12 @@
+../Core/Src/stm32g4xx_it.c:121:6:HAL_UART_RxCpltCallback	4
+../Core/Src/stm32g4xx_it.c:262:6:NMI_Handler	1
+../Core/Src/stm32g4xx_it.c:277:6:HardFault_Handler	1
+../Core/Src/stm32g4xx_it.c:292:6:MemManage_Handler	1
+../Core/Src/stm32g4xx_it.c:307:6:BusFault_Handler	1
+../Core/Src/stm32g4xx_it.c:322:6:UsageFault_Handler	1
+../Core/Src/stm32g4xx_it.c:337:6:SVC_Handler	1
+../Core/Src/stm32g4xx_it.c:350:6:DebugMon_Handler	1
+../Core/Src/stm32g4xx_it.c:363:6:PendSV_Handler	1
+../Core/Src/stm32g4xx_it.c:376:6:SysTick_Handler	1
+../Core/Src/stm32g4xx_it.c:397:6:USART1_IRQHandler	1
+../Core/Src/stm32g4xx_it.c:411:6:USART2_IRQHandler	1

@@ -1,0 +1,9 @@
+../Core/Src/main.c:140:6:UART1_SendByte	16	static
+../Core/Src/main.c:148:6:TMC2209_SetCurrent	40	static
+../Core/Src/main.c:189:6:TMC2209_Init	8	static
+../Core/Src/main.c:200:6:motor_enable	16	static
+../Core/Src/main.c:213:6:step_pulse	16	static
+../Core/Src/main.c:225:6:motor_step	8	static
+../Core/Src/main.c:264:5:main	88	static
+../Core/Src/main.c:444:6:SystemClock_Config	88	static
+../Core/Src/main.c:493:6:Error_Handler	4	static,ignoring_inline_asm
